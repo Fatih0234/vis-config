@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Docs - Config Vis</title>
+  <link rel="stylesheet" href="../styles/main.css">
+  <link rel="stylesheet" href="../../node_modules/prismjs/themes/prism-tomorrow.css">
+</head>
+<body>
+  <div class="app-container">
+    <nav class="sidebar">
+      <div class="sidebar-nav">
+        <a class="nav-item" data-page="home">
+          <span class="nav-icon">🏠</span>
+          <span>Home</span>
+        </a>
+        <a class="nav-item" data-page="layers">
+          <span class="nav-icon">📋</span>
+          <span>Layers</span>
+        </a>
+        <a class="nav-item" data-page="merge">
+          <span class="nav-icon">🔀</span>
+          <span>Merge</span>
+        </a>
+        <a class="nav-item active" data-page="docs">
+          <span class="nav-icon">📖</span>
+          <span>Docs</span>
+        </a>
+      </div>
+      <div class="window-controls">
+        <button class="window-btn minimize">─</button>
+        <button class="window-btn maximize">☐</button>
+        <button class="window-btn close">✕</button>
+      </div>
+    </nav>
+
+    <main class="main-content">
+      <header class="header" style="webkit-app-region: drag;">
+        <h1>Reference Documentation</h1>
+      </header>
+
+      <div class="content" id="mainContent">
+        <nav class="sub-nav" id="docNav">
+          <span class="sub-nav-item active" data-doc="config">Config</span>
+          <span class="sub-nav-item" data-doc="permissions">Permissions</span>
+          <span class="sub-nav-item" data-doc="profiles-overview">Profiles Overview</span>
+          <span class="sub-nav-item" data-doc="profiles-config">Profiles Config</span>
+          <span class="sub-nav-item" data-doc="profiles-security">Profiles Security</span>
+        </nav>
+        <input type="text" class="search-input" id="searchInput" placeholder="Search documentation...">
+        <div id="docContent">
+          <div class="loading">Loading documentation...</div>
+        </div>
+      </div>
+
+      <footer class="status-bar">
+        <span id="profileStatus">Profile: --</span>
+        <span id="layerCount">Layers: --</span>
+      </footer>
+    </main>
+  </div>
+
+  <script src="../../node_modules/marked/marked.min.js"></script>
+  <script src="../../node_modules/prismjs/prism.js"></script>
+  <script src="../../node_modules/prismjs/components/prism-json.js"></script>
+  <script src="../../node_modules/prismjs/components/prism-bash.js"></script>
+  <script src="../../node_modules/prismjs/components/prism-xml-doc.js"></script>
+  <script src="../renderer/shared.js"></script>
+  <script src="../renderer/docs.js"></script>
+</body>
+</html>
